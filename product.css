@@ -1,0 +1,49 @@
+
+ body {
+      font-family: 'Inter', sans-serif;
+    }
+    .product-card img {
+      height: 250px;
+      object-fit: cover;
+    }
+    .filter-bar {
+      background-color: #f8f9fa;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    #link1:hover , #link2:hover , #link3:hover ,#link4:hover{
+      text-decoration: underline;
+    }
+
+
+    #card1 , #card2 , #card3{
+        transition: transform 0.4s;
+    }
+
+    #card1:hover , #card2:hover , #card3:hover{
+      transform: scale(1.03);
+      background-color: white; 
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+
+/* Medium Devices (≥ 768px) */
+@media (min-width: 768px) {
+  .product-card img {
+    height: 260px;
+  }
+
+  .filter-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .filter-bar select {
+    width: auto;
+  }
+}
+
+
+
+ 

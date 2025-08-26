@@ -1,0 +1,34 @@
+
+ body {
+      font-family: 'Inter', sans-serif;
+    }
+    .cart-img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .cart-total {
+      background-color: #f8f9fa;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    .quantity-input {
+      width: 70px;
+    }
+
+     #link1:hover , #link2:hover , #link3:hover , #link4:hover{
+      text-decoration: underline;
+    }
+
+/* Desktop (min-width: 768px and above) - no major changes needed */
+@media (min-width: 768px) {
+  .cart-img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .quantity-input {
+    width: 70px;
+  }
+}

@@ -1,0 +1,43 @@
+ body {
+      font-family: 'Inter', sans-serif;
+    }
+    .product-img {
+      height: 400px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .related-products img {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    
+    #link1:hover , #link2:hover , #link3:hover , #link4:hover{
+      text-decoration: underline;
+    }
+
+
+    #card1 , #card2 , #card3{
+        transition: transform 0.4s;
+    }
+
+    #card1:hover , #card2:hover , #card3:hover , #card4:hover{
+      transform: scale(1.03);
+      background-color: white; 
+      box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+    }
+
+/* Medium Devices (Tablets ≥ 768px) */
+@media (min-width: 768px) {
+  .hero h1 {
+    font-size: 2.75rem;
+  }
+
+  .product-img {
+    height: 450px;
+  }
+
+  .related-products img {
+    height: 220px;
+  }
+}
